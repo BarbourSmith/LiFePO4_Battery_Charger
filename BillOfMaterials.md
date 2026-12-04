@@ -2,3 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|Guanlan 29.2V 30A LiFePO4 battery charger, IP67, SB50 plug|1|$119.99|[Amazon](https://www.amazon.com/dp/B0DG819XXL?tag=maslowcnc01-20)|
+|Total: |1|$119.99| |
+
+_Amazon links in this list are affiliate links to fund development_
