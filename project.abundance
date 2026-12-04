@@ -7,7 +7,7 @@
   "ioValues": [
     {
       "name": "AC_Wire_Length",
-      "ioValue": 40
+      "ioValue": 45
     },
     {
       "name": "DC_Wire_Length",
@@ -11372,7 +11372,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 40,
+                  "ioValue": 45,
                   "currentEquation": "AC_Wire_Length"
                 }
               ]
