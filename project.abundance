@@ -7,7 +7,7 @@
   "ioValues": [
     {
       "name": "AC_Wire_Length",
-      "ioValue": 45
+      "ioValue": 40
     },
     {
       "name": "DC_Wire_Length",
@@ -11372,7 +11372,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 45,
+                  "ioValue": 40,
                   "currentEquation": "AC_Wire_Length"
                 }
               ]
@@ -11535,12 +11535,12 @@
       ],
       "allConnectors": [
         {
-          "ap2Name": "Shape 1",
+          "ap2Name": "Shape2",
           "ap1ID": "id-27375",
           "ap2ID": "id-27401"
         },
         {
-          "ap2Name": "Shape2",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-27378",
           "ap2ID": "id-27401"
         },
@@ -12022,7 +12022,7 @@
       ],
       "allConnectors": [
         {
-          "ap2Name": "Shape 1",
+          "ap2Name": "Shape3",
           "ap1ID": "id-27423",
           "ap2ID": "id-27487"
         },
@@ -12032,7 +12032,7 @@
           "ap2ID": "id-27487"
         },
         {
-          "ap2Name": "Shape3",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-27446",
           "ap2ID": "id-27487"
         },
@@ -12122,7 +12122,7 @@
   ],
   "allConnectors": [
     {
-      "ap2Name": "Shape 1",
+      "ap2Name": "Shape3",
       "ap1ID": "id-25528",
       "ap2ID": "id-27734"
     },
@@ -12137,12 +12137,12 @@
       "ap2ID": "id-27419"
     },
     {
-      "ap2Name": "Shape2",
+      "ap2Name": "Shape 1",
       "ap1ID": "id-27371",
       "ap2ID": "id-27734"
     },
     {
-      "ap2Name": "Shape3",
+      "ap2Name": "Shape2",
       "ap1ID": "id-27419",
       "ap2ID": "id-27734"
     },
