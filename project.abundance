@@ -3725,7 +3725,7 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
-              "selectedColor": "Orange"
+              "selectedColor": "Yellow"
             },
             {
               "atomType": "Molecule",
